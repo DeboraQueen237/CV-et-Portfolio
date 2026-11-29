@@ -1,0 +1,17 @@
+{
+  "name": "debora-akwa-cv-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio professionnel bilingue (FR/EN) et CV A4 de Akwa Tchio Débora Princesse — Développeuse Web Full-Stack & Solutions IA.",
+  "author": "Akwa Tchio Débora Princesse <deboraprincesse237@gmail.com>",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "visuals": "node scripts/generate-visuals.mjs",
+    "pdfs": "node scripts/build.mjs && node scripts/generate-pdfs.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

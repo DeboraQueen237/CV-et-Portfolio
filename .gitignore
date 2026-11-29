@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.tmp-renders/
+.tmp-pdf-profile/
+.DS_Store
+Thumbs.db
+*.log
