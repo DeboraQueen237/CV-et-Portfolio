@@ -136,7 +136,7 @@ export function renderCvPage(lang) {
         <div>📞 <a href="https://wa.me/237695199134">${SITE_CONFIG.phonePrimary}</a> / ${SITE_CONFIG.phoneSecondary}</div>
         <div>🔗 <a href="${SITE_CONFIG.linkedinUrl}">linkedin.com/in/debora-akwa</a></div>
         <div>💻 <a href="${SITE_CONFIG.githubProfileUrl}">github.com/DeboraQueen237</a></div>
-        <div>🌐 <a href="${SITE_CONFIG.siteUrl}/">deboraqueen237.github.io/CV-et-Portfolio</a></div>
+        <div>🌐 <a href="${SITE_CONFIG.siteUrl}/">cv-et-portfolio-eight.vercel.app</a></div>
       </div>
     </header>
 

@@ -10,25 +10,25 @@
 </p>
 
 <p align="center">
-  <a href="https://deboraqueen237.github.io/CV-et-Portfolio/"><img src="https://img.shields.io/badge/Portfolio_Live_(FR)-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio FR" /></a>
-  <a href="https://deboraqueen237.github.io/CV-et-Portfolio/en/"><img src="https://img.shields.io/badge/Live_Portfolio_(EN)-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio EN" /></a>
-  <a href="https://deboraqueen237.github.io/CV-et-Portfolio/cv.html"><img src="https://img.shields.io/badge/CV_Web_&_PDF_(A4)-F59E0B?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="CV A4" /></a>
+  <a href="https://cv-et-portfolio-eight.vercel.app/"><img src="https://img.shields.io/badge/Portfolio_Live_(FR)-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio FR" /></a>
+  <a href="https://cv-et-portfolio-eight.vercel.app/en/index.html"><img src="https://img.shields.io/badge/Live_Portfolio_(EN)-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio EN" /></a>
+  <a href="https://cv-et-portfolio-eight.vercel.app/cv.html"><img src="https://img.shields.io/badge/CV_Web_&_PDF_(A4)-F59E0B?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="CV A4" /></a>
   <a href="https://www.linkedin.com/in/debora-akwa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://wa.me/237695199134"><img src="https://img.shields.io/badge/WhatsApp-+237_695_19_91_34-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
 ---
 
-## 🔗 Accès Rapide aux Pages Déployées
+## 🔗 Accès Rapide aux Pages Déployées (Vercel — Rapide Cameroun & International)
 
 | Ressource | Lien Direct |
 | :--- | :--- |
-| **Portfolio Principal (Français)** | [https://deboraqueen237.github.io/CV-et-Portfolio/](https://deboraqueen237.github.io/CV-et-Portfolio/) |
-| **Portfolio International (English)** | [https://deboraqueen237.github.io/CV-et-Portfolio/en/](https://deboraqueen237.github.io/CV-et-Portfolio/en/) |
-| **CV Web Interactif & Imprimable (FR)** | [https://deboraqueen237.github.io/CV-et-Portfolio/cv.html](https://deboraqueen237.github.io/CV-et-Portfolio/cv.html) |
-| **Interactive Web Resume (EN)** | [https://deboraqueen237.github.io/CV-et-Portfolio/en/cv.html](https://deboraqueen237.github.io/CV-et-Portfolio/en/cv.html) |
-| **Téléchargement Direct CV PDF (FR)** | [CV-Akwa-Tchio-Debora-Princesse-FR.pdf](https://deboraqueen237.github.io/CV-et-Portfolio/cv/CV-Akwa-Tchio-Debora-Princesse-FR.pdf) |
-| **Direct PDF Resume Download (EN)** | [CV-Akwa-Tchio-Debora-Princesse-EN.pdf](https://deboraqueen237.github.io/CV-et-Portfolio/cv/CV-Akwa-Tchio-Debora-Princesse-EN.pdf) |
+| **Portfolio Principal (Français)** | [https://cv-et-portfolio-eight.vercel.app/](https://cv-et-portfolio-eight.vercel.app/) |
+| **Portfolio International (English)** | [https://cv-et-portfolio-eight.vercel.app/en/index.html](https://cv-et-portfolio-eight.vercel.app/en/index.html) |
+| **CV Web Interactif & Imprimable (FR)** | [https://cv-et-portfolio-eight.vercel.app/cv.html](https://cv-et-portfolio-eight.vercel.app/cv.html) |
+| **Interactive Web Resume (EN)** | [https://cv-et-portfolio-eight.vercel.app/en/cv.html](https://cv-et-portfolio-eight.vercel.app/en/cv.html) |
+| **Téléchargement Direct CV PDF (FR)** | [CV-Akwa-Tchio-Debora-Princesse-FR.pdf](https://cv-et-portfolio-eight.vercel.app/cv/CV-Akwa-Tchio-Debora-Princesse-FR.pdf) |
+| **Direct PDF Resume Download (EN)** | [CV-Akwa-Tchio-Debora-Princesse-EN.pdf](https://cv-et-portfolio-eight.vercel.app/cv/CV-Akwa-Tchio-Debora-Princesse-EN.pdf) |
 
 ---
 
@@ -47,7 +47,7 @@
 6. **Référencement Complet SEO & GEO (Moteurs de Recherche + Moteurs IA)** :
    - **SEO Technique** : balises canoniques, métadonnées géolocalisées (`Yaoundé, CM`), aperçus sociaux Open Graph (`1200×630`) et Twitter Cards, `sitemap.xml` multilingue et `robots.txt`.
    - **Schema.org JSON-LD (`@graph`)** : entités reliées `Person`, `ProfilePage`, `WebSite`, `ProfessionalService`, `ItemList` (`SoftwareSourceCode`) et `FAQPage`.
-   - **GEO (Generative Engine Optimization)** : fichiers [`llms.txt`](https://deboraqueen237.github.io/CV-et-Portfolio/llms.txt) et `llms-full.txt` structurés pour permettre à **ChatGPT, Gemini, Claude et Perplexity** de citer fidèlement le profil, les services freelance et les projets de Débora.
+   - **GEO (Generative Engine Optimization)** : fichiers [`llms.txt`](https://cv-et-portfolio-eight.vercel.app/llms.txt) et `llms-full.txt` structurés pour permettre à **ChatGPT, Gemini, Claude et Perplexity** de citer fidèlement le profil, les services freelance et les projets de Débora.
    - **Ultra-Performance** : zéro dépendance JavaScript lourde côté client (`~8.8 Ko` de JS et `~23 Ko` de CSS).
 
 ---
@@ -117,10 +117,10 @@ Une fois modifié, exécute simplement `git commit` et `git push` : le workflow 
    - *Note : Le bouton « Envoyer directement sur WhatsApp » fonctionne immédiatement sans aucune activation préalable.*
 2. **Indexer le site sur Google en 2 minutes** :
    - Ouvre [Google Search Console](https://search.google.com/search-console).
-   - Ajoute le préfixe d'URL : `https://deboraqueen237.github.io/CV-et-Portfolio/`
+   - Ajoute le préfixe d'URL principal : `https://cv-et-portfolio-eight.vercel.app/`
    - Dans l'onglet **Sitemaps**, soumets : `sitemap.xml`
-3. **Déploiement alternatif sur Vercel (URL courte optionnelle)** :
-   - Connecte-toi gratuitement sur [vercel.com](https://vercel.com) avec ton compte GitHub `DeboraQueen237` et importe `CV-et-Portfolio` : le fichier `vercel.json` est déjà préconfiguré.
+3. **Déploiement continu automatique (Vercel + GitHub)** :
+   - Chaque `git push` sur la branche `main` met automatiquement à jour le site principal en 5 secondes sur [cv-et-portfolio-eight.vercel.app](https://cv-et-portfolio-eight.vercel.app/).
 
 ---
 

@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  siteUrl: 'https://deboraqueen237.github.io/CV-et-Portfolio',
+  siteUrl: 'https://cv-et-portfolio-eight.vercel.app',
   repoUrl: 'https://github.com/DeboraQueen237/CV-et-Portfolio',
   githubUsername: 'DeboraQueen237',
   githubProfileUrl: 'https://github.com/DeboraQueen237',
